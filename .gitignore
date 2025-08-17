@@ -34,3 +34,7 @@ Thumbs.db
 *.jks
 *.keystore
 keystore.properties
+signing.properties
+*.jks
+*.keystore
+/app/keystore/
