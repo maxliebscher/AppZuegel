@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode palette -->
+    <color name="md_bg">#121212</color>
+    <color name="md_text">#FFFFFFFF</color>
+    <color name="md_accent">#2A7BE4</color>
+    <color name="md_card">#1E1E20</color>
+    <color name="md_card_border">#2A2A2E</color>
+    <color name="md_warn">#EF5350</color>
+</resources>
