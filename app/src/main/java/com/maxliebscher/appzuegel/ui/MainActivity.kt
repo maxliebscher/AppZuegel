@@ -104,7 +104,7 @@ class MainActivity : AppCompatActivity() {
             newOnes.forEach { pkg -> repo.blockUntil(pkg, now + millis) }
             adapter.refreshStatus()
             AlertDialog.Builder(this)
-                .setTitle("Der Zeitsperr-Kaiser verfügt")
+                .setTitle("Der Zeitschalt-Kaiser verfügt")
                 .setMessage("Sperren aktiviert. Änderungen erst nach Ablauf möglich.")
                 .setPositiveButton("Jawohl!", null)
                 .show()

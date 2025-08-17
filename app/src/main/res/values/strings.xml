@@ -5,7 +5,7 @@
     <string name="service_status_disabled">Dienst: Nicht aktiv</string>
     <string name="activate_discipline">Disziplin aktivieren</string>
     <string name="note_locked_changes">⚠️ Nach Aktivierung können bestehende Sperren erst nach Ablauf geändert werden.</string>
-    <string name="kaiser_title">Der Zeitsperr‑Kaiser</string>
+    <string name="kaiser_title">Der Zeitschalt‑Kaiser</string>
     <string name="dev_unblock">Ich habe keine Disziplin</string>
     <string name="enable_service">Dienst aktivieren</string>
     <string name="installed_apps">Installierte Apps</string>
@@ -15,5 +15,5 @@
     <string name="currently_blocked">Bereits gesperrt</string>
     <string name="countdown">Noch %1$s</string>
     <string name="back_to_work">Zurück zur Arbeit</string>
-    <string name="version">v0.1</string>
+    <string name="version">v0.1.1</string>
 </resources>

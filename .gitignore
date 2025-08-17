@@ -1,16 +1,36 @@
-# Gradle files
+# Gradle
 .gradle/
-build/
-*/build/
-
-# IntelliJ / Android Studio
-.idea/
-*.iml
-
-# Local configuration file (SDK path, etc)
+**/build/
 local.properties
 
-# Log/OS files
-*.log
+# Keep the wrapper (WICHTIG)
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# NDK / CMake / intermediates
+.cxx/
+.externalNativeBuild/
+navigation.json
+.navigation/
+
+# Outputs / Captures
+captures/
+**/outputs/
+*.apk
+*.aab
+
+# OS / misc
 .DS_Store
 Thumbs.db
+*.log
+
+# Keystores (niemals committen)
+*.jks
+*.keystore
+keystore.properties
