@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">App-Zügel</string>
+    <string name="accessibility_description">Blockiert ausgewählte Apps für eine festgelegte Zeit. Bitte aktivieren.</string>
+    <string name="service_status_enabled">Dienst: Aktiv</string>
+    <string name="service_status_disabled">Dienst: Nicht aktiv</string>
+    <string name="activate_discipline">Disziplin aktivieren</string>
+    <string name="note_locked_changes">⚠️ Nach Aktivierung können bestehende Sperren erst nach Ablauf geändert werden.</string>
+    <string name="kaiser_title">Der Zeitsperr‑Kaiser</string>
+    <string name="dev_unblock">Ich habe keine Disziplin</string>
+    <string name="enable_service">Dienst aktivieren</string>
+    <string name="installed_apps">Installierte Apps</string>
+    <string name="duration_label">Sperrdauer</string>
+    <string name="settings">Einstellungen</string>
+    <string name="blocked_until">Gesperrt bis %1$s</string>
+    <string name="currently_blocked">Bereits gesperrt</string>
+    <string name="countdown">Noch %1$s</string>
+    <string name="back_to_work">Zurück zur Arbeit</string>
+    <string name="version">v0.1</string>
+</resources>
