@@ -42,6 +42,9 @@ class AppListAdapter(
         val until = repo.blockedUntil(item.packageName)
         val blocked = until != null && until > now
 
+        holder.cb.setOnCheckedChangeListener(null)
+        holder.itemView.setOnClickListener(null)
+
         if (blocked) {
             val time = DateFormat.getTimeFormat(ctx).format(until)
             holder.status.text = ctx.getString(R.string.blocked_until, time)
@@ -50,7 +53,6 @@ class AppListAdapter(
         } else {
             holder.status.text = ""
             holder.cb.isEnabled = true
-            holder.cb.setOnCheckedChangeListener(null)
             holder.cb.isChecked = selected.contains(item.packageName)
             holder.cb.setOnCheckedChangeListener { _, checked ->
                 if (checked) selected.add(item.packageName) else selected.remove(item.packageName)
