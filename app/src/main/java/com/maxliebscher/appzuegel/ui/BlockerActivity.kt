@@ -1,10 +1,12 @@
 
 package com.maxliebscher.appzuegel.ui
 
+import android.content.Intent
 import android.os.Bundle
 import android.os.CountDownTimer
 import android.widget.Button
 import android.widget.TextView
+import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import com.maxliebscher.appzuegel.R
 import com.maxliebscher.appzuegel.data.BlockRepository
@@ -35,18 +37,41 @@ class BlockerActivity : AppCompatActivity() {
         tvCountdown = findViewById(R.id.tvCountdown)
         btnBack = findViewById(R.id.btnBack)
 
-        tvQuote.text = quotes.random()
+        bindForIntent(intent)
 
-        val pkg = intent.getStringExtra("pkg")
-        val until = if (pkg != null) repo.blockedUntil(pkg) ?: 0L else 0L
-        startCountdown(until)
+        btnBack.setOnClickListener { goHome() }
+        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                goHome()
+            }
+        })
+    }
 
-        btnBack.setOnClickListener { finish() }
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        bindForIntent(intent)
     }
 
     override fun onDestroy() {
         super.onDestroy()
         timer?.cancel()
+    }
+
+    private fun bindForIntent(intent: Intent?) {
+        tvQuote.text = quotes.random()
+        val pkg = intent?.getStringExtra("pkg")
+        val until = if (pkg != null) repo.blockedUntil(pkg) ?: 0L else 0L
+        startCountdown(until)
+    }
+
+    private fun goHome() {
+        val homeIntent = Intent(Intent.ACTION_MAIN).apply {
+            addCategory(Intent.CATEGORY_HOME)
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK
+        }
+        startActivity(homeIntent)
+        finish()
     }
 
     private fun startCountdown(until: Long) {
